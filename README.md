@@ -2,7 +2,6 @@
 
 > **High-contrast, cyber-editorial personal portfolio engineered in plain vanilla HTML, CSS, and JavaScript with zero frameworks, zero dependencies, and zero build steps.**
 
-![Portfolio Preview Concept](me.png)
 
 ---
 
