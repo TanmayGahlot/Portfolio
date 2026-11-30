@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tanmay Gahlot — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Tanmay Gahlot — First-year B.Tech CSE student at Newton School of Technology, Pune. Building with AI, exploring web apps, 3D, and systems.">
+  <meta name="theme-color" content="#0b0617">
+
+  <!-- Typography: Space Grotesk / Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient Grid Pattern & Subtle Vignette -->
+  <div class="bg-grid-layer" aria-hidden="true"></div>
+  <div class="vignette-overlay" aria-hidden="true"></div>
+
+  <!-- Technical Viewport Corner Crop Marks -->
+  <div class="hud-crop crop-tl" aria-hidden="true"></div>
+  <div class="hud-crop crop-tr" aria-hidden="true"></div>
+  <div class="hud-crop crop-bl" aria-hidden="true"></div>
+  <div class="hud-crop crop-br" aria-hidden="true"></div>
+
+  <!-- TOP NAVIGATION (Matching Reference DG. Header) -->
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="#hero" class="nav-brand" aria-label="Tanmay Gahlot">
+          <span class="brand-monogram">TG.</span>
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+
+      <!-- Nav Links & Interactive Tools -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">ABOUT</a></li>
+          <li><a href="#skills" class="nav-link">SKILLS</a></li>
+          <li><a href="#contributions" class="nav-link">CONTRIBUTIONS</a></li>
+          <li><a href="#projects" class="nav-link">PROJECTS</a></li>
+          <li><a href="#education" class="nav-link">EDUCATION</a></li>
+          <li><a href="#contact" class="nav-link">CONTACT</a></li>
+        </ul>
+
+        <!-- Audio FX Toggle (Replicating "SOUND ON" from Reference) -->
+        <button class="sound-toggle-btn" id="sound-toggle" aria-label="Toggle subtle audio effects" title="Toggle audio feedback">
+          <span class="sound-bars" aria-hidden="true">
+            <span class="s-bar"></span>
+            <span class="s-bar"></span>
+            <span class="s-bar"></span>
+          </span>
+          <span class="sound-label mono-upper">SOUND OFF</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION (Full Viewport Hero matching reference visual) -->
+    <section class="hero-section" id="hero" aria-label="Hero Section">
+      
+      <!-- Sub-Header Technical Category Tags (Matching / BRAND IDENTITY / MOTION & FILM [ AI CONTENT ]) -->
+      <div class="hero-category-tags">
+        <div class="category-tag-item">
+          <span class="tag-slash">/</span>
+          <span class="tag-title">SYSTEMS &amp; TOOLS</span>
+        </div>
+        <div class="category-tag-item">
+          <span class="tag-slash">/</span>
+          <span class="tag-title">FULL STACK</span>
+        </div>
+        <div class="category-tag-item tag-item-active">
+          <div class="focus-bracket bracket-left"></div>
+          <span class="tag-title highlight-text">AI ORCHESTRATION</span>
+          <div class="focus-bracket bracket-right"></div>
+        </div>
+        <div class="category-tag-item">
+          <span class="tag-slash">/</span>
+          <span class="tag-title">OPEN SOURCE</span>
+        </div>
+      </div>
+
+      <!-- Hero Visual Core (Silhouette + Blend Typography + 3D FIG Tiles) -->
+      <div class="hero-stage" id="hero-stage">
+        
+        <!-- Floating 3D FIG Skill Tiles (With Authentic Logos) -->
+        <div class="floating-cards-layer" id="cards-layer" aria-label="Skill Figure Cards">
+          
+          <!-- FIG. 01: Python (Official Python Logo) -->
+          <a href="https://github.com/S-AI-Projects/mcp-for-beginners/pull/82" target="_blank" rel="noopener noreferrer" class="fig-card fig-card-1" data-depth="1.3" title="Python Proof (PR #82)">
+            <div class="fig-header">
+              <span class="fig-label">FIG. 01</span>
+              <span class="fig-fraction">P/01</span>
+            </div>
+            <div class="fig-icon-box">
+              <svg class="fig-icon" viewBox="0 0 24 24" fill="currentColor" aria-label="Python Logo">
+                <path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/>
+              </svg>
+            </div>
+            <div class="fig-footer">
+              <span class="fig-name">Python</span>
+            </div>
+          </a>
+
+          <!-- FIG. 02: Go (Official Go Logo with Speedlines & Letters) -->
+          <a href="[CARD LINK]" target="_blank" rel="noopener noreferrer" class="fig-card fig-card-2" data-depth="-1.1" title="Go Proof">
+            <div class="fig-header">
+              <span class="fig-label">FIG. 02</span>
+              <span class="fig-fraction">G/02</span>
+            </div>
+            <div class="fig-icon-box">
+              <svg class="fig-icon" viewBox="0 0 24 24" fill="currentColor" aria-label="Go Logo">
+                <path d="M1.811 10.231c-.047 0-.058-.023-.035-.059l.246-.315c.023-.035.081-.058.128-.058h4.172c.046 0 .058.035.035.07l-.199.303c-.023.036-.082.07-.117.07zM.047 11.306c-.047 0-.059-.023-.035-.058l.245-.316c.023-.035.082-.058.129-.058h5.328c.047 0 .07.035.058.07l-.093.28c-.012.047-.058.07-.105.07zm2.828 1.075c-.047 0-.059-.035-.035-.07l.163-.292c.023-.035.07-.07.117-.07h2.337c.047 0 .07.035.07.082l-.023.28c0 .047-.047.082-.082.082zm12.129-2.36c-.736.187-1.239.327-1.963.514-.176.046-.187.058-.34-.117-.174-.199-.303-.327-.548-.444-.737-.362-1.45-.257-2.115.175-.795.514-1.204 1.274-1.192 2.22.011.935.654 1.706 1.577 1.835.795.105 1.46-.175 1.987-.77.105-.13.198-.27.315-.434H10.47c-.245 0-.304-.152-.222-.35.152-.362.432-.97.596-1.274a.315.315 0 01.292-.187h4.253c-.023.316-.023.631-.07.947a4.983 4.983 0 01-.958 2.29c-.841 1.11-1.94 1.8-3.33 1.986-1.145.152-2.209-.07-3.143-.77-.865-.655-1.356-1.52-1.484-2.595-.152-1.274.222-2.419.993-3.424.83-1.086 1.928-1.776 3.272-2.02 1.098-.2 2.15-.07 3.096.571.62.41 1.063.97 1.356 1.648.07.105.023.164-.117.2m3.868 6.461c-1.064-.024-2.034-.328-2.852-1.029a3.665 3.665 0 01-1.262-2.255c-.21-1.32.152-2.489.947-3.529.853-1.122 1.881-1.706 3.272-1.95 1.192-.21 2.314-.095 3.33.595.923.63 1.496 1.484 1.648 2.605.198 1.578-.257 2.863-1.344 3.962-.771.783-1.718 1.273-2.805 1.495-.315.06-.63.07-.934.106zm2.78-4.72c-.011-.153-.011-.27-.034-.387-.21-1.157-1.274-1.81-2.384-1.554-1.087.245-1.788.935-2.045 2.033-.21.912.234 1.835 1.075 2.21.643.28 1.285.244 1.905-.07.923-.48 1.425-1.228 1.484-2.233z"/>
+              </svg>
+            </div>
+            <div class="fig-footer">
+              <span class="fig-name">Go</span>
+            </div>
+          </a>
+
+          <!-- FIG. 03: Antigravity (Official Antigravity Icon) -->
+          <a href="#projects" class="fig-card fig-card-3" data-depth="2.1" title="Antigravity Projects">
+            <div class="fig-header">
+              <span class="fig-label">FIG. 03</span>
+              <span class="fig-fraction">AG/03</span>
+            </div>
+            <div class="fig-icon-box fig-glow-icon">
+              <img src="antigravity.png" alt="Antigravity Logo" class="fig-logo-img" />
+            </div>
+            <div class="fig-footer">
+              <span class="fig-name">Antigravity</span>
+            </div>
+          </a>
+
+          <!-- FIG. 04: AI-assisted Development (Official OpenAI Spiral Logo) -->
+          <a href="#projects" class="fig-card fig-card-4" data-depth="-1.7" title="AI-Assisted Development">
+            <div class="fig-header">
+              <span class="fig-label">FIG. 04</span>
+              <span class="fig-fraction">AI/04</span>
+            </div>
+            <div class="fig-icon-box">
+              <svg class="fig-icon" viewBox="0 0 24 24" fill="currentColor" aria-label="AI Logo">
+                <path d="M22.282 9.821a5.985 5.985 0 0 0-.516-4.91 6.046 6.046 0 0 0-6.51-2.9A6.065 6.065 0 0 0 4.981 4.18a5.985 5.985 0 0 0-3.998 2.9 6.046 6.046 0 0 0 .743 7.097 5.98 5.98 0 0 0 .51 4.911 6.051 6.051 0 0 0 6.515 2.9A5.985 5.985 0 0 0 13.26 24a6.056 6.056 0 0 0 5.772-4.206 5.99 5.99 0 0 0 3.997-2.9 6.056 6.056 0 0 0-.747-7.073zM13.26 22.43a4.476 4.476 0 0 1-2.876-1.04l.141-.081 4.779-2.758a.795.795 0 0 0 .392-.681v-6.737l2.02 1.168a.071.071 0 0 1 .038.052v5.583a4.504 4.504 0 0 1-4.494 4.494zM3.6 18.304a4.47 4.47 0 0 1-.535-3.014l.142.085 4.783 2.759a.771.771 0 0 0 .78 0l5.843-3.369v2.332a.08.08 0 0 1-.033.062L9.74 19.95a4.5 4.5 0 0 1-6.14-1.646zM2.34 8.487a4.477 4.477 0 0 1 2.351-1.98v5.677a.79.79 0 0 0 .392.681l5.834 3.37-2.02 1.168a.076.076 0 0 1-.071 0l-4.83-2.786A4.504 4.504 0 0 1 2.34 8.487zm16.597 3.855l-5.833-3.37L15.123 7.8a.076.076 0 0 1 .071 0l4.83 2.791a4.494 4.494 0 0 1-.676 8.105v-5.678a.79.79 0 0 0-.407-.667zm2.01-3.023l-.141-.085-4.774-2.782a.776.776 0 0 0-.785 0L9.409 9.821V7.49a.075.075 0 0 1 .033-.061l4.838-2.792a4.5 4.5 0 0 1 6.68 4.66zM8.306 14.505l-2.02-1.163a.08.08 0 0 1-.038-.057V7.702a4.5 4.5 0 0 1 7.37-3.453l-.142.08-4.778 2.758a.795.795 0 0 0-.392.681zm1.096-2.505l2.6-1.5 2.6 1.5v3l-2.6 1.5-2.6-1.5z"/>
+              </svg>
+            </div>
+            <div class="fig-footer">
+              <span class="fig-name">AI-Assisted Dev</span>
+            </div>
+          </a>
+
+          <!-- FIG. 05: Vercel (Official Vercel Triangle Logo) -->
+          <a href="https://minigooglesnai.vercel.app/" target="_blank" rel="noopener noreferrer" class="fig-card fig-card-5" data-depth="1.2" title="Vercel Deployment (Mini Google)">
+            <div class="fig-header">
+              <span class="fig-label">FIG. 05</span>
+              <span class="fig-fraction">V/05</span>
+            </div>
+            <div class="fig-icon-box">
+              <svg class="fig-icon" viewBox="0 0 24 24" fill="currentColor" aria-label="Vercel Logo">
+                <path d="M24 22.525H0l12-21.05 12 21.05z"/>
+              </svg>
+            </div>
+            <div class="fig-footer">
+              <span class="fig-name">Vercel</span>
+            </div>
+          </a>
+
+          <!-- FIG. 06: GitHub (Official GitHub Invertocat Logo) -->
+          <a href="https://github.com/TanmayGahlot" target="_blank" rel="noopener noreferrer" class="fig-card fig-card-6" data-depth="-1.4" title="GitHub Profile">
+            <div class="fig-header">
+              <span class="fig-label">FIG. 06</span>
+              <span class="fig-fraction">GH/06</span>
+            </div>
+            <div class="fig-icon-box">
+              <svg class="fig-icon" viewBox="0 0 24 24" fill="currentColor" aria-label="GitHub Logo">
+                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+              </svg>
+            </div>
+            <div class="fig-footer">
+              <span class="fig-name">GitHub</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Silhouette & Giant Difference Name Centerpiece -->
+        <div class="silhouette-blend-wrap">
+          <img src="me.png" alt="Tanmay Gahlot Silhouette" class="hero-silhouette" id="hero-silhouette" />
+          
+          <div class="hero-name-container">
+            <span class="name-prefix mono-upper">I'M</span>
+            <h1 class="hero-name" aria-label="Tanmay Gahlot">TANMAY GAHLOT</h1>
+          </div>
+        </div>
+
+        <!-- Floating Action CTA & Tagline (Positioned lower right like in reference) -->
+        <div class="hero-cta-group">
+          <p class="hero-tagline mono-upper">Trying to be a jack of all trades.</p>
+          <div class="hero-btn-row">
+            <a href="#projects" class="hero-btn btn-solid-chalk">
+              <span>SEE THE WORK</span>
+              <span class="btn-arrow">↓</span>
+            </a>
+            <a href="#contact" class="hero-btn btn-outline-dark">
+              <span class="btn-triangle">►</span>
+              <span>CONTACT ME</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Bottom Telemetry Bar (Matching 00:00:01:59 and AMS 52.37N in reference) -->
+      <div class="hero-bottom-telemetry">
+        <div class="telemetry-left">
+          <span class="telemetry-timecode" id="live-timecode">00:00:00:00</span>
+          <span class="telemetry-separator">/</span>
+          <span class="telemetry-sub mono-upper">01 // IDENTITY // SYS.READY</span>
+        </div>
+        
+        <div class="telemetry-center">
+          <span class="crosshair-marker">+</span>
+        </div>
+
+        <div class="telemetry-right">
+          <span class="tag-live-dot" aria-hidden="true"></span>
+          <span class="telemetry-tag mono-upper">PUNE, INDIA</span>
+          <span class="telemetry-status mono-upper">// OPEN TO INTERNSHIPS AND PROJECTS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: ABOUT ME -->
+    <section class="section-container" id="about" aria-labelledby="heading-about">
+      <div class="section-header">
+        <div class="section-meta mono-upper">01 // DOSSIER</div>
+        <h2 id="heading-about" class="section-title">About Me</h2>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="editorial-card about-card">
+        <div class="card-corner-crop crop-tl-inner"></div>
+        <div class="card-corner-crop crop-tr-inner"></div>
+        <div class="card-corner-crop crop-bl-inner"></div>
+        <div class="card-corner-crop crop-br-inner"></div>
+
+        <div class="card-hud-label mono-upper">CORE BIOGRAPHY // CST.01</div>
+        <div id="about-text-container" class="about-body">
+          <!-- Injected via script.js editable variable ABOUT_PARAGRAPH -->
+        </div>
+
+        <div class="about-telemetry-grid">
+          <div class="telemetry-col">
+            <span class="col-label mono-upper">Institution</span>
+            <span class="col-value">Newton School of Technology, Pune</span>
+          </div>
+          <div class="telemetry-col">
+            <span class="col-label mono-upper">Program</span>
+            <span class="col-value">B.Tech Computer Science &amp; Engineering</span>
+          </div>
+          <div class="telemetry-col">
+            <span class="col-label mono-upper">Domain Focus</span>
+            <span class="col-value">AI Tooling, Systems &amp; Web Apps</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SKILLS -->
+    <section class="section-container" id="skills" aria-labelledby="heading-skills">
+      <div class="section-header">
+        <div class="section-meta mono-upper">02 // ARSENAL</div>
+        <h2 id="heading-skills" class="section-title">Technical Skills</h2>
+        <p class="section-desc">Each competency maps directly to verifiable repositories and pull requests.</p>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="skills-grid" id="skills-container">
+        <!-- Rendered dynamically by script.js from SKILLS_DATA -->
+      </div>
+    </section>
+
+    <!-- SECTION 3: S&AI OPEN-SOURCE CONTRIBUTIONS -->
+    <section class="section-container" id="contributions" aria-labelledby="heading-contributions">
+      <div class="section-header">
+        <div class="section-meta mono-upper">03 // UPSTREAM CONTRIBUTIONS</div>
+        <h2 id="heading-contributions" class="section-title">S&amp;AI Contributions</h2>
+        <p class="section-desc">
+          Core pull requests merged upstream to 
+          <a href="https://github.com/S-AI-Projects/mcp-for-beginners" target="_blank" rel="noopener noreferrer" class="link-chalk">
+            S-AI-Projects / mcp-for-beginners ↗
+          </a>
+        </p>
+        <div class="section-rule"></div>
+      </div>
+
+      <!-- Repo Overview Banner -->
+      <div class="editorial-card repo-banner">
+        <div class="repo-banner-left">
+          <span class="hud-pill mono-upper">UPSTREAM REPOSITORY</span>
+          <h3 class="repo-banner-title">S-AI-Projects / mcp-for-beginners</h3>
+          <p class="repo-banner-desc">Official community educational implementations and reference architecture for Model Context Protocol (MCP) servers and tool orchestration.</p>
+        </div>
+        <div class="repo-banner-right">
+          <a href="https://github.com/S-AI-Projects/mcp-for-beginners" target="_blank" rel="noopener noreferrer" class="hero-btn btn-outline-dark btn-compact">
+            <span>REPOSITORY ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Pull Requests Grid -->
+      <div class="contributions-grid" id="contributions-container">
+        <!-- Rendered dynamically by script.js from PR_CONTRIBUTIONS_DATA -->
+      </div>
+    </section>
+
+    <!-- SECTION 4: PROJECTS -->
+    <section class="section-container" id="projects" aria-labelledby="heading-projects">
+      <div class="section-header">
+        <div class="section-meta mono-upper">04 // SELECTED BUILDS</div>
+        <h2 id="heading-projects" class="section-title">Featured Projects</h2>
+        <p class="section-desc">
+          Software built with rapid AI orchestration in <span class="badge-antigravity mono-upper"><img src="antigravity.png" alt="" class="badge-icon" /> Antigravity (AI-assisted)</span>.
+        </p>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="projects-grid" id="projects-container">
+        <!-- Rendered dynamically by script.js from PROJECTS_DATA -->
+      </div>
+    </section>
+
+    <!-- SECTION 5: EDUCATION & ACHIEVEMENTS -->
+    <section class="section-container" id="education" aria-labelledby="heading-education">
+      <div class="section-header">
+        <div class="section-meta mono-upper">05 // BACKGROUND</div>
+        <h2 id="heading-education" class="section-title">Education &amp; Achievements</h2>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="education-grid">
+        <!-- Education Card -->
+        <div class="editorial-card edu-card">
+          <div class="card-hud-label mono-upper">ACADEMICS</div>
+          <h3 class="edu-degree">B.Tech in Computer Science and Engineering</h3>
+          <p class="edu-school">Newton School of Technology, Pune</p>
+          <div class="edu-tags">
+            <span class="tag-box mono-upper">FIRST YEAR</span>
+            <span class="tag-box mono-upper">GRADUATION // <strong class="placeholder-val">[GRADUATION YEAR]</strong></span>
+          </div>
+          <p class="edu-summary">
+            Synthesizing core computational foundations with modern rapid product engineering, AI agent architectures, and autonomous tooling.
+          </p>
+        </div>
+
+        <!-- Achievements Card -->
+        <div class="editorial-card achievements-card">
+          <div class="card-hud-label mono-upper">VERIFIED MILESTONES</div>
+          <h3 class="achieve-title-heading">Honors &amp; Milestones</h3>
+          <ul class="achievements-list" id="achievements-list">
+            <!-- Rendered dynamically by script.js from ACHIEVEMENTS_DATA -->
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CONTACT -->
+    <section class="section-container" id="contact" aria-labelledby="heading-contact">
+      <div class="section-header">
+        <div class="section-meta mono-upper">06 // TRANSMISSION</div>
+        <h2 id="heading-contact" class="section-title">Contact</h2>
+        <p class="section-desc">Available for engineering internships, technical collaborations, and exploratory builds.</p>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Direct Email Card -->
+        <div class="editorial-card contact-card">
+          <div class="contact-card-header">
+            <span class="mono-upper card-hud-label">ELECTRONIC MAIL</span>
+            <span class="contact-symbol">✉</span>
+          </div>
+          <a href="mailto:TanmayGahlott@gmail.com" id="contact-email-link" class="contact-link-main">
+            TanmayGahlott@gmail.com
+          </a>
+          <span class="contact-note mono-upper">Direct transmission ↗</span>
+        </div>
+
+        <!-- GitHub Card (Handle displayed as visible text) -->
+        <div class="editorial-card contact-card">
+          <div class="contact-card-header">
+            <span class="mono-upper card-hud-label">CODE REPOSITORY</span>
+            <span class="contact-symbol">⌥</span>
+          </div>
+          <a href="https://github.com/TanmayGahlot" target="_blank" rel="noopener noreferrer" class="contact-link-main">
+            <span class="github-visible-handle">TanmayGahlot</span>
+          </a>
+          <span class="contact-note mono-upper">github.com/TanmayGahlot ↗</span>
+        </div>
+
+        <!-- LinkedIn Card -->
+        <div class="editorial-card contact-card">
+          <div class="contact-card-header">
+            <span class="mono-upper card-hud-label">PROFESSIONAL NETWORK</span>
+            <span class="contact-symbol">⚲</span>
+          </div>
+          <a href="https://www.linkedin.com/in/tanmay-gahlot-aba5b8288/" target="_blank" rel="noopener noreferrer" class="contact-link-main">
+            Tanmay Gahlot
+          </a>
+          <span class="contact-note mono-upper">linkedin.com/in/tanmay-gahlot ↗</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <span class="mono-upper footer-brand">TG. // TANMAY GAHLOT</span>
+        <span class="footer-copy mono-upper">2026 / PUNE, INDIA / DEPLOYED ON VERCEL</span>
+      </div>
+      <div class="footer-right">
+        <a href="#hero" class="back-top-link mono-upper">TOP OF PAGE ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Vanilla JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
