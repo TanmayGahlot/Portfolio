@@ -11,7 +11,7 @@ A performance-first personal portfolio website built for **Tanmay Gahlot** (Firs
 
 ### Visual Architecture & Aesthetic
 * **Monolithic Typography & Difference Inversion**: Name headline (`TANMAY GAHLOT`) rendered in bold **Space Grotesk** at `11.2vw` using `mix-blend-mode: difference`. Characters dynamically invert to pitch-black wherever they cross over the white cutout silhouette while glowing chalk-white outside it.
-* **Solid Silhouette Masking**: Profile portrait ([`me.png`](me.png)) rendered as a solid chalk-white silhouette centered at the base of the viewport using pure CSS filters (`brightness(0) invert(1)`).
+* **Solid Silhouette Masking**: Profile portrait ([`image.png`](image.png)) rendered as a solid chalk-white silhouette centered at the base of the viewport using pure CSS filters (`brightness(0) invert(1)`).
 * **Floating 3D FIG Skill Cards**: Interactive cards (`FIG. 01` to `FIG. 06`) with authentic vector/image logos (Python, Go, Antigravity, AI-Assisted Dev, Vercel, GitHub) floating around the head with independent 3D tilt, depth transforms, and mouse-directed parallax.
 * **Procedural Web Audio Engine**: Integrated Web Audio API micro-synth sound effects. Features subtle high-frequency blips on interaction and an aerodynamic, velocity-aware bandpass **whoosh sound effect on window scrolling** and section transitions.
 * **Telemetry HUD**: Military/cyberpunk HUD accents including corner crop marks, technical category focus brackets (`[ AI ORCHESTRATION ]`), real-time 30fps film timecode clock (`HH:MM:SS:FF`), and Pune coordinate beacons.
@@ -25,7 +25,7 @@ Portfolio/
 ├── index.html        # Semantic, accessible HTML5 layout across all 6 sections
 ├── style.css         # Responsive cyber-editorial CSS, CSS variables & 3D transforms
 ├── script.js         # Modular vanilla JavaScript (audio synth, parallax, data drivers)
-├── me.png            # Portrait cutout for the hero centerpiece silhouette
+├── image.png         # Portrait cutout for the hero centerpiece silhouette
 ├── antigravity.png   # High-resolution Antigravity icon asset
 └── README.md         # Architecture and documentation
 ```
